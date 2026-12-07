@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>EJ Surgical Solutions | Care Cupboard</title>
+  <meta name="description" content="Home-care and medical essentials supplied by EJ Surgical Solutions (Care Cupboard) in George, Western Cape. Blood pressure monitors, pulse oximeters, first aid, carer and bathroom aids. Prices in ZAR incl. VAT with free delivery on all orders across South Africa.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="EJ Surgical Solutions | Care Cupboard">
+  <meta property="og:description" content="Home-care and medical essentials supplied by EJ Surgical Solutions, a SAHPRA-licensed medical supplier in George, Western Cape. Prices in ZAR incl. VAT with free delivery on all orders.">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to main content</a>
+
+  <div class="announce" role="region" aria-label="Delivery and returns notice">
+    <div class="container announce-inner">
+      <span><strong>Free delivery</strong> on all orders across South Africa</span>
+      <span class="announce-sep" aria-hidden="true">·</span>
+      <span>7-day returns on unopened items</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#/" class="brand" aria-label="EJ Surgical Solutions – Care Cupboard Home">
+        <img src="icon.svg" alt="" width="38" height="38" class="brand-mark">
+        <span class="brand-text">
+          <span class="brand-name">EJ Surgical Solutions</span>
+          <span class="brand-sub">Care Cupboard · home-care shop</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#/shop" data-nav="shop">Shop</a>
+        <a href="#/page/about-us" data-nav="about-us">About</a>
+        <a href="#/page/contact" data-nav="contact">Contact</a>
+        <button type="button" class="cart-trigger" id="open-drawer" aria-label="Open cart" aria-controls="cart-drawer" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-trigger-label">Cart</span>
+          <span class="cart-badge" id="cc" aria-live="polite">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-title">EJ Surgical Solutions (Pty) Ltd</p>
+        <p class="footer-tagline">Care Cupboard · home-care shop</p>
+        <p class="footer-desc">Products supplied by EJ Surgical Solutions, a SAHPRA-licensed medical supplier based in George, Western Cape, serving doctors and clinics across the Garden Route.</p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Contact</h2>
+        <ul class="footer-list">
+          <li>George, Western Cape</li>
+          <li><a href="mailto:lyle.jamane@ejsurgicalsolutions.co.za">lyle.jamane@ejsurgicalsolutions.co.za</a></li>
+          <li><a href="https://wa.me/27817361219" target="_blank" rel="noopener">WhatsApp: 081 736 1219</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Store &amp; Policies</h2>
+        <nav aria-label="Footer navigation">
+          <ul class="footer-list footer-links">
+            <li><a href="#/shop">All products</a></li>
+            <li><a href="#/page/about-us">About us</a></li>
+            <li><a href="#/page/shipping-policy">Shipping policy</a></li>
+            <li><a href="#/page/returns-refunds">Returns &amp; refunds</a></li>
+            <li><a href="#/page/privacy-policy">Privacy policy</a></li>
+            <li><a href="#/page/terms-of-service">Terms of service</a></li>
+            <li><a href="#/page/medical-disclaimer">Medical disclaimer</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© EJ Surgical Solutions (Pty) Ltd · All prices in ZAR, incl. VAT · Free delivery nationwide</span>
+        <span class="preview-pill">Design preview</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-in Cart Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="drawer-header">
+      <h2 id="drawer-title">Your cart <span id="drawer-count" class="muted"></span></h2>
+      <button type="button" class="icon-btn" id="close-drawer" aria-label="Close cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+    <div class="drawer-footer" id="drawer-footer"></div>
+  </aside>
+
+  <!-- Sticky Mobile Bottom Cart Bar -->
+  <div class="mobile-cart-bar" id="mobile-cart-bar" role="region" aria-label="Cart summary" hidden>
+    <div class="mobile-cart-info">
+      <span class="mobile-cart-meta" id="mbar-meta">0 items · Free delivery</span>
+      <strong class="mobile-cart-total" id="mbar-total">R0.00</strong>
+    </div>
+    <div class="mobile-cart-actions">
+      <button type="button" class="btn btn-outline btn-sm" id="mbar-open">View cart</button>
+      <a href="#/checkout" class="btn btn-primary btn-sm">Checkout</a>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="pages.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

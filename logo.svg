@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+<g transform="translate(70,70) scale(0.5078)">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2BA89A"/><stop offset="1" stop-color="#1F7F78"/></linearGradient></defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#g)"/>
+  <!-- cupboard / house -->
+  <path d="M256 92 L408 196 V392 a24 24 0 0 1 -24 24 H128 a24 24 0 0 1 -24 -24 V196 Z" fill="#FFFFFF"/>
+  <rect x="226" y="316" width="14" height="60" rx="7" fill="#BFE6DA"/><rect x="272" y="316" width="14" height="60" rx="7" fill="#BFE6DA"/>
+  <!-- heart -->
+  <path d="M256 290 C 214 258, 178 230, 196 196 C 210 172, 242 174, 256 198 C 270 174, 302 172, 316 196 C 334 230, 298 258, 256 290 Z" fill="#7BC8A4" transform="translate(0,-14)"/>
+</g>
+<text x="370" y="215" font-family="Nunito" font-weight="800" font-size="116" fill="#1F7F78" letter-spacing="-2">Care<tspan fill="#4FA88A"> Cupboard</tspan></text>
+<text x="376" y="282" font-family="Nunito" font-weight="600" font-size="38" fill="#5B6B70" letter-spacing="3">HOME CARE, DELIVERED</text>
+</svg>
