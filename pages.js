@@ -14,19 +14,19 @@ const PAGES={
 </ul>
 <h3>Bundles that save time</h3>
 <p>Our kits, like the Home Heart-Check Bundle and the Carer Monthly Box, put the items you need together in one order so you don't have to shop item by item.</p>
-<p><strong>EJ Surgical Solutions (Pty) Ltd</strong> (Care Cupboard)<br>Registration no. 2018/428518/07 · VAT no. 4750292379<br>George, Western Cape, 6529<br>Email: <a href="mailto:lyle.jamane@ejsurgicalsolutions.co.za">lyle.jamane@ejsurgicalsolutions.co.za</a> · WhatsApp / Phone: <a href="https://wa.me/27817361219" target="_blank" rel="noopener">081 736 1219</a></p>
+<p><strong>EJ Surgical Solutions (Pty) Ltd</strong> (Care Cupboard)<br>Registration no. 2018/428518/07 · VAT no. 4750292379<br>George, Western Cape, 6529<br>Email: <a href="mailto:orders@ejsurgicalsolutions.co.za">orders@ejsurgicalsolutions.co.za</a> · WhatsApp / Phone: <a href="https://wa.me/27817361219" target="_blank" rel="noopener">081 736 1219</a></p>
 `,
 "contact": `<h2>Contact EJ Surgical Solutions</h2>
 <p>Questions about a product, sizing, your order or delivery? We're happy to help.</p>
 <ul>
-<li><strong>Email:</strong> <a href="mailto:lyle.jamane@ejsurgicalsolutions.co.za">lyle.jamane@ejsurgicalsolutions.co.za</a></li>
+<li><strong>Email:</strong> <a href="mailto:orders@ejsurgicalsolutions.co.za">orders@ejsurgicalsolutions.co.za</a></li>
 <li><strong>WhatsApp:</strong> <a href="https://wa.me/27817361219" target="_blank" rel="noopener">081 736 1219 (Chat on WhatsApp)</a></li>
 <li><strong>Phone:</strong> <a href="tel:+27817361219">081 736 1219</a></li>
 <li><strong>Hours:</strong> Monday to Friday, 08:00–17:00 (closed on public holidays)</li>
 </ul>
 <p>Please include your order number (e.g. CC1234567) if your question is about an order. We aim to reply within one working day.</p>
 <p><em>We can't give medical advice. For health concerns, please speak to your doctor, nurse or pharmacist.</em></p>
-<p><strong>EJ Surgical Solutions (Pty) Ltd</strong> (Care Cupboard)<br>Registration no. 2018/428518/07 · VAT no. 4750292379<br>George, Western Cape, 6529<br>Email: <a href="mailto:lyle.jamane@ejsurgicalsolutions.co.za">lyle.jamane@ejsurgicalsolutions.co.za</a> · WhatsApp / Phone: <a href="https://wa.me/27817361219" target="_blank" rel="noopener">081 736 1219</a></p>
+<p><strong>EJ Surgical Solutions (Pty) Ltd</strong> (Care Cupboard)<br>Registration no. 2018/428518/07 · VAT no. 4750292379<br>George, Western Cape, 6529<br>Email: <a href="mailto:orders@ejsurgicalsolutions.co.za">orders@ejsurgicalsolutions.co.za</a> · WhatsApp / Phone: <a href="https://wa.me/27817361219" target="_blank" rel="noopener">081 736 1219</a></p>
 `,
 "shipping-policy": `<h2>Shipping Policy</h2>
 <h3>Where we deliver</h3>
@@ -43,8 +43,8 @@ const PAGES={
 <h3>Receiving your parcel</h3>
 <p>Please make sure someone can receive the parcel at the delivery address. If the courier can't deliver after their attempts, the parcel may come back to us and re-delivery may cost extra. Please check your parcel when it arrives and tell us within 48 hours if anything is damaged or missing.</p>
 <h3>Questions</h3>
-<p>Email <a href="mailto:lyle.jamane@ejsurgicalsolutions.co.za">lyle.jamane@ejsurgicalsolutions.co.za</a> or <a href="https://wa.me/27817361219" target="_blank" rel="noopener">WhatsApp 081 736 1219</a>.</p>
-<p><strong>EJ Surgical Solutions (Pty) Ltd</strong> (Care Cupboard)<br>Registration no. 2018/428518/07 · VAT no. 4750292379<br>George, Western Cape, 6529<br>Email: <a href="mailto:lyle.jamane@ejsurgicalsolutions.co.za">lyle.jamane@ejsurgicalsolutions.co.za</a> · WhatsApp / Phone: <a href="https://wa.me/27817361219" target="_blank" rel="noopener">081 736 1219</a></p>
+<p>Email <a href="mailto:orders@ejsurgicalsolutions.co.za">orders@ejsurgicalsolutions.co.za</a> or <a href="https://wa.me/27817361219" target="_blank" rel="noopener">WhatsApp 081 736 1219</a>.</p>
+<p><strong>EJ Surgical Solutions (Pty) Ltd</strong> (Care Cupboard)<br>Registration no. 2018/428518/07 · VAT no. 4750292379<br>George, Western Cape, 6529<br>Email: <a href="mailto:orders@ejsurgicalsolutions.co.za">orders@ejsurgicalsolutions.co.za</a> · WhatsApp / Phone: <a href="https://wa.me/27817361219" target="_blank" rel="noopener">081 736 1219</a></p>
 `,
 "returns-refunds": `<h2>Returns &amp; Refunds Policy</h2>
 <p>We want you to be happy with your order from EJ Surgical Solutions (Care Cupboard). This policy follows the Consumer Protection Act 68 of 2008 (CPA) and the Electronic Communications and Transactions Act 25 of 2002 (ECTA). Nothing in it limits your rights under those laws.</p>
@@ -56,7 +56,7 @@ const PAGES={
 <p>If an item is defective, not fit for its purpose, or not what you ordered, you may return it within <strong>6 months of delivery</strong>. You can choose a repair, a replacement or a full refund. We pay reasonable return courier costs for these returns. Damage from misuse, accidents or not following the instructions isn't covered. Medical devices such as BP monitors and oximeters may also carry the manufacturer's warranty.</p>
 <h3>4. How to return</h3>
 <ol>
-<li>Email <a href="mailto:lyle.jamane@ejsurgicalsolutions.co.za">lyle.jamane@ejsurgicalsolutions.co.za</a> or <a href="https://wa.me/27817361219" target="_blank" rel="noopener">WhatsApp 081 736 1219</a> with your order number, the item, the reason and photos if it's damaged or faulty.</li>
+<li>Email <a href="mailto:orders@ejsurgicalsolutions.co.za">orders@ejsurgicalsolutions.co.za</a> or <a href="https://wa.me/27817361219" target="_blank" rel="noopener">WhatsApp 081 736 1219</a> with your order number, the item, the reason and photos if it's damaged or faulty.</li>
 <li>We'll confirm the return and arrange collection or give you the return address.</li>
 <li>Pack the item securely, with all its parts, manuals and original packaging.</li>
 </ol>
@@ -64,13 +64,13 @@ const PAGES={
 <p>We refund to your original payment method once we've received and checked the item, within 30 days at most and usually much sooner. Delivery is free on all orders, and for faulty or wrong items we also cover reasonable return courier costs.</p>
 <h3>6. Bundles</h3>
 <p>Bundles and kits are sold as one item. A change-of-mind return must include the complete, unopened bundle. If one item in a bundle is faulty, we'll replace that item.</p>
-<p><strong>EJ Surgical Solutions (Pty) Ltd</strong> (Care Cupboard)<br>Registration no. 2018/428518/07 · VAT no. 4750292379<br>George, Western Cape, 6529<br>Email: <a href="mailto:lyle.jamane@ejsurgicalsolutions.co.za">lyle.jamane@ejsurgicalsolutions.co.za</a> · WhatsApp / Phone: <a href="https://wa.me/27817361219" target="_blank" rel="noopener">081 736 1219</a></p>
+<p><strong>EJ Surgical Solutions (Pty) Ltd</strong> (Care Cupboard)<br>Registration no. 2018/428518/07 · VAT no. 4750292379<br>George, Western Cape, 6529<br>Email: <a href="mailto:orders@ejsurgicalsolutions.co.za">orders@ejsurgicalsolutions.co.za</a> · WhatsApp / Phone: <a href="https://wa.me/27817361219" target="_blank" rel="noopener">081 736 1219</a></p>
 `,
 "privacy-policy": `<h2>Privacy Policy</h2>
 <p>Last updated: 19 October 2026</p>
 <p>EJ Surgical Solutions (Pty) Ltd (Care Cupboard, "we") respects your privacy. We process personal information in line with the Protection of Personal Information Act 4 of 2013 (POPIA). This policy explains what we collect, why, and your rights.</p>
 <h3>1. Responsible party and Information Officer</h3>
-<p>EJ Surgical Solutions (Pty) Ltd, George, Western Cape, 6529. Information Officer: Lyle Jamane, <a href="mailto:lyle.jamane@ejsurgicalsolutions.co.za">lyle.jamane@ejsurgicalsolutions.co.za</a>, 081 736 1219.</p>
+<p>EJ Surgical Solutions (Pty) Ltd, George, Western Cape, 6529. Information Officer: Lyle Jamane, <a href="mailto:orders@ejsurgicalsolutions.co.za">orders@ejsurgicalsolutions.co.za</a>, 081 736 1219.</p>
 <h3>2. What we collect</h3>
 <ul>
 <li>Contact and delivery details: name, email, phone number, delivery and billing address.</li>
@@ -103,7 +103,7 @@ const PAGES={
 <p>Last updated: 19 October 2026</p>
 <p>These terms apply to your use of the EJ Surgical Solutions – Care Cupboard website and to all orders you place with us. By placing an order, you accept these terms.</p>
 <h3>1. Who we are</h3>
-<p><strong>EJ Surgical Solutions (Pty) Ltd</strong> (Care Cupboard)<br>Registration no. 2018/428518/07 · VAT no. 4750292379<br>George, Western Cape, 6529<br>Email: <a href="mailto:lyle.jamane@ejsurgicalsolutions.co.za">lyle.jamane@ejsurgicalsolutions.co.za</a> · WhatsApp / Phone: <a href="https://wa.me/27817361219" target="_blank" rel="noopener">081 736 1219</a></p>
+<p><strong>EJ Surgical Solutions (Pty) Ltd</strong> (Care Cupboard)<br>Registration no. 2018/428518/07 · VAT no. 4750292379<br>George, Western Cape, 6529<br>Email: <a href="mailto:orders@ejsurgicalsolutions.co.za">orders@ejsurgicalsolutions.co.za</a> · WhatsApp / Phone: <a href="https://wa.me/27817361219" target="_blank" rel="noopener">081 736 1219</a></p>
 <h3>2. Orders and contract</h3>
 <p>Placing an order is an offer to buy. A contract is formed when we confirm your order and accept payment. We may decline or cancel an order (with a full refund) if an item is out of stock, a price or description was clearly wrong, or we suspect fraud.</p>
 <h3>3. Prices and payment</h3>

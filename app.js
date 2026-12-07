@@ -6,7 +6,7 @@
   const STORE = {
     brand: 'EJ Surgical Solutions',
     shopName: 'Care Cupboard',
-    email: 'lyle.jamane@ejsurgicalsolutions.co.za',
+    email: 'orders@ejsurgicalsolutions.co.za',
     whatsappNumber: '27817361219',
     whatsappDisplay: '081 736 1219',
     eft: {
