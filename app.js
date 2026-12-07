@@ -5,10 +5,13 @@
 
   const STORE = {
     brand: 'EJ Surgical Solutions',
+    legalName: 'EJ Surgical Solutions (Pty) Ltd',
     shopName: 'Care Cupboard',
+    baseUrl: 'https://lylejamane-alt.github.io/care-cupboard-gemini-preview/',
     email: 'orders@ejsurgicalsolutions.co.za',
     whatsappNumber: '27817361219',
     whatsappDisplay: '081 736 1219',
+    telephoneSchema: '+27-81-736-1219',
     eft: {
       accountName: 'EJ SURGICAL SOLUTIONS (PTY) LTD',
       bank: 'Capitec Business',
@@ -100,7 +103,144 @@
   }
 
   function stripHtml(html) {
-    return String(html || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+    return String(html || '')
+      .replace(/<[^>]*>/g, ' ')
+      .replace(/&nbsp;/gi, ' ')
+      .replace(/&amp;/gi, '&')
+      .replace(/&lt;/gi, '<')
+      .replace(/&gt;/gi, '>')
+      .replace(/&quot;/gi, '"')
+      .replace(/&#39;|&#x27;/gi, "'")
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  /* ---------- Structured Data (JSON-LD) ---------- */
+
+  function buildHomeJsonLd() {
+    return {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Organization',
+          '@id': `${STORE.baseUrl}#organization`,
+          name: STORE.brand,
+          legalName: STORE.legalName,
+          url: STORE.baseUrl,
+          logo: `${STORE.baseUrl}icon.svg`,
+          email: STORE.email,
+          telephone: STORE.telephoneSchema,
+          address: {
+            '@type': 'PostalAddress',
+            addressLocality: 'George',
+            addressRegion: 'Western Cape',
+            postalCode: '6529',
+            addressCountry: 'ZA'
+          },
+          contactPoint: {
+            '@type': 'ContactPoint',
+            contactType: 'customer support',
+            telephone: STORE.telephoneSchema,
+            email: STORE.email,
+            areaServed: 'ZA',
+            availableLanguage: ['en']
+          }
+        },
+        {
+          '@type': 'WebSite',
+          '@id': `${STORE.baseUrl}#website`,
+          name: `${STORE.brand} | ${STORE.shopName}`,
+          url: STORE.baseUrl,
+          inLanguage: 'en-ZA',
+          publisher: {
+            '@id': `${STORE.baseUrl}#organization`
+          }
+        }
+      ]
+    };
+  }
+
+  function buildProductJsonLd(p) {
+    if (!p) return null;
+    const productUrl = `${STORE.baseUrl}#/product/${encodeURIComponent(p.id)}`;
+    const imageUrl = `${STORE.baseUrl}${String(p.img || '').replace(/^\/+/, '')}`;
+    const schema = {
+      '@context': 'https://schema.org',
+      '@type': 'Product',
+      name: p.title,
+      image: imageUrl,
+      description: stripHtml(p.desc),
+      sku: p.sku,
+      mpn: p.sku,
+      category: p.type,
+      url: productUrl,
+      brand: {
+        '@type': 'Brand',
+        name: STORE.brand
+      },
+      offers: {
+        '@type': 'Offer',
+        url: productUrl,
+        priceCurrency: 'ZAR',
+        price: Number(p.price).toFixed(2),
+        availability: 'https://schema.org/InStock',
+        itemCondition: 'https://schema.org/NewCondition',
+        seller: {
+          '@type': 'Organization',
+          name: STORE.brand
+        },
+        shippingDetails: {
+          '@type': 'OfferShippingDetails',
+          shippingRate: {
+            '@type': 'MonetaryAmount',
+            value: '0.00',
+            currency: 'ZAR'
+          },
+          shippingDestination: {
+            '@type': 'DefinedRegion',
+            addressCountry: 'ZA'
+          }
+        },
+        hasMerchantReturnPolicy: {
+          '@type': 'MerchantReturnPolicy',
+          applicableCountry: 'ZA',
+          returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+          merchantReturnDays: 7,
+          returnMethod: 'https://schema.org/ReturnByMail',
+          returnFees: 'https://schema.org/ReturnShippingFees',
+          itemCondition: 'https://schema.org/NewCondition'
+        }
+      }
+    };
+
+    if (hasOptions(p)) {
+      schema.additionalProperty = [
+        {
+          '@type': 'PropertyValue',
+          name: p.options.label,
+          value: p.options.values.join(', ')
+        }
+      ];
+    }
+
+    return schema;
+  }
+
+  function updateJsonLd(schemaObj) {
+    document.querySelectorAll('script#cc-jsonld, script[data-cc-jsonld]').forEach((el) => {
+      el.remove();
+    });
+    if (!schemaObj) return;
+
+    const jsonText = JSON.stringify(schemaObj, null, 2);
+    JSON.parse(jsonText);
+
+    const script = document.createElement('script');
+    script.type = 'application/ld+json';
+    script.id = 'cc-jsonld';
+    script.setAttribute('data-cc-jsonld', 'true');
+    script.textContent = jsonText;
+    document.head.appendChild(script);
   }
 
   /* ---------- Cart Storage & Calculations ---------- */
@@ -340,13 +480,11 @@
 
     if (!t.items.length) {
       drawerBody.innerHTML = `
-        <div class="empty-state" style="margin:8px 0;border:0;padding:24px 8px">
-          <div class="empty-icon" aria-hidden="true">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
-          </div>
+        <div class="empty-state drawer-empty">
+          <p class="eyebrow">Cart</p>
           <h3>Your cart is empty</h3>
-          <p>Browse home-care essentials with free delivery anywhere in South Africa.</p>
-          <a href="#/shop" class="btn btn-primary" data-close-drawer>Browse products</a>
+          <p>Browse home-care essentials with free courier delivery anywhere in South Africa.</p>
+          <a href="#/shop" class="btn btn-primary" data-close-drawer>Browse catalogue</a>
         </div>
       `;
       drawerFooter.innerHTML = '';
@@ -371,6 +509,8 @@
 
   function openDrawer() {
     if (drawerIsOpen) return;
+    clearTimeout(toastTimer);
+    toastEl.hidden = true;
     lastFocusedBeforeDrawer = document.activeElement;
     drawerIsOpen = true;
     renderDrawer();
@@ -405,35 +545,36 @@
 
   /* ---------- Reusable UI Components ---------- */
 
-  function renderProductCard(p) {
+  function renderProductCard(p, eager) {
     const hasCompare = p.compare > 0;
     const savings = hasCompare && p.compare > p.price ? Math.round(p.compare - p.price) : 0;
     const isOptioned = hasOptions(p);
+    const loadingAttr = eager ? '' : ' loading="lazy"';
 
-    let badgeHtml = '';
-    if (savings > 0) {
-      badgeHtml = `<span class="card-badge">Save R${savings}</span>`;
-    } else if (isOptioned) {
-      badgeHtml = `<span class="card-badge teal">${esc(p.options.values.length)} sizes</span>`;
-    }
+    const metaNote = isOptioned
+      ? `<span class="card-meta-opt">${esc(p.options.values.length)} sizes</span>`
+      : '';
 
     const actionHtml = isOptioned
-      ? `<a class="btn btn-outline" href="#/product/${encodeURIComponent(p.id)}">Choose ${esc(p.options.label.toLowerCase())}</a>`
-      : `<button type="button" class="btn btn-outline" data-quick-add="${esc(p.id)}">Add to cart</button>`;
+      ? `<a class="btn btn-outline card-btn" href="#/product/${encodeURIComponent(p.id)}">Select ${esc(p.options.label.toLowerCase())}</a>`
+      : `<button type="button" class="btn btn-outline card-btn" data-quick-add="${esc(p.id)}">Add to cart</button>`;
 
     return `
       <article class="card">
         <a class="card-link" href="#/product/${encodeURIComponent(p.id)}">
           <div class="card-media">
-            ${badgeHtml}
-            <img src="${esc(p.img)}" alt="${esc(p.title)}" width="800" height="800" loading="lazy" decoding="async">
+            <img src="${esc(p.img)}" alt="${esc(p.title)}" width="800" height="800"${loadingAttr} decoding="async">
           </div>
           <div class="card-body">
-            <span class="card-type">${esc(p.type)}</span>
+            <div class="card-meta">
+              <span class="card-type">${esc(p.type)}</span>
+              ${metaNote}
+            </div>
             <h3 class="card-title">${esc(p.title)}</h3>
             <div class="card-price-row">
               <span class="price">${R(p.price)}</span>
-              ${hasCompare ? `<span class="was-price">was ${R(p.compare)}</span>` : ''}
+              ${hasCompare ? `<span class="was-price">${R(p.compare)}</span>` : ''}
+              ${savings > 0 ? `<span class="save-note">Save R${savings}</span>` : ''}
             </div>
           </div>
         </a>
@@ -447,23 +588,36 @@
   /* ---------- Views ---------- */
 
   function renderHome() {
-    const bestSellers = PRODUCTS.filter((p) => p.cols.includes('Best Sellers'));
-    const bestIds = new Set(bestSellers.map((p) => p.id));
-    const featured = [
-      ...bestSellers,
-      ...PRODUCTS.filter((p) => !bestIds.has(p.id)).slice(0, 6)
+    const heroProduct = byId('home-heart-check-bundle') || PRODUCTS[0];
+    const preferredIds = [
+      'home-heart-check-bundle',
+      'rossmax-upper-arm-bp-monitor-ch155f',
+      'fingertip-pulse-oximeter-cms50dl',
+      'folding-walking-frame-front-wheels',
+      'shower-chair-height-adjustable',
+      'nitrile-gloves-100'
     ];
-    const repeatBuys = PRODUCTS.filter((p) => p.cols.includes('Repeat Buys'));
+    const featured = preferredIds.map(byId).filter(Boolean);
+    if (featured.length < 6) {
+      const seen = new Set(featured.map((p) => p.id));
+      for (const p of PRODUCTS) {
+        if (!seen.has(p.id)) {
+          featured.push(p);
+          seen.add(p.id);
+        }
+        if (featured.length >= 6) break;
+      }
+    }
 
-    const categoryCards = COLLECTIONS.filter(
-      (c) => c.title !== 'Best Sellers' && c.title !== 'Repeat Buys'
-    ).map((c) => {
+    const departmentCols = COLLECTIONS.filter((c) => c.title !== 'Best Sellers');
+    const categoryCards = departmentCols.map((c) => {
       const count = PRODUCTS.filter((p) => p.cols.includes(c.title)).length;
+      const countStr = String(count).padStart(2, '0');
       return `
         <a class="cat-card" href="#/shop/${encodeURIComponent(c.title)}">
           <div class="cat-card-top">
-            <strong>${esc(c.title)}</strong>
-            <span class="cat-count">${count} ${count === 1 ? 'item' : 'items'}</span>
+            <h3 class="cat-title">${esc(c.title)}</h3>
+            <span class="cat-count">${countStr} ${count === 1 ? 'item' : 'items'} <span class="cat-arrow" aria-hidden="true">→</span></span>
           </div>
           <p>${esc(c.desc)}</p>
         </a>
@@ -472,83 +626,75 @@
 
     app.innerHTML = `
       <section class="hero" aria-label="Welcome to EJ Surgical Solutions Care Cupboard">
-        <div class="hero-inner">
-          <span class="hero-eyebrow">SAHPRA-licensed medical supplier · George, Western Cape</span>
-          <h1>Home-care essentials, supplied by medical professionals</h1>
-          <p>Blood pressure monitors, pulse oximeters, wound care, carer essentials and bathroom aids — supplied by EJ Surgical Solutions, serving doctors and clinics across the Garden Route, with free delivery anywhere in South Africa.</p>
+        <div class="hero-copy">
+          <p class="eyebrow">SAHPRA-Licensed Medical Supplier · George, Western Cape</p>
+          <h1>Clinical-grade home care, supplied directly to your door.</h1>
+          <p class="hero-lead">Blood pressure monitors, pulse oximeters, wound dressings, carer supplies and bathroom mobility aids — sourced by EJ Surgical Solutions, serving doctors and clinics across the Garden Route, with free delivery anywhere in South Africa.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#/shop">Shop all products</a>
-            <a class="btn btn-outline" href="#/shop/Bundles">View value bundles</a>
+            <a class="btn btn-primary" href="#/shop">Browse catalogue</a>
+            <a class="btn btn-outline" href="#/shop/Bundles">View care bundles</a>
           </div>
         </div>
+
+        ${heroProduct ? `
+        <a class="hero-feature" href="#/product/${encodeURIComponent(heroProduct.id)}" aria-label="Featured kit: ${esc(heroProduct.title)}">
+          <div class="hero-feature-media">
+            <img src="${esc(heroProduct.img)}" alt="${esc(heroProduct.title)}" width="800" height="800" decoding="async">
+          </div>
+          <div class="hero-feature-caption">
+            <div>
+              <span class="hero-feature-kicker">Featured Diagnostic Kit · ${esc(heroProduct.sku)}</span>
+              <strong class="hero-feature-title">Home Heart-Check Bundle</strong>
+            </div>
+            <span class="hero-feature-price">${R(heroProduct.price)} <small>incl. VAT</small></span>
+          </div>
+        </a>
+        ` : ''}
       </section>
 
-      <section class="trust-grid" aria-label="Store commitments">
-        <div class="trust-card">
-          <div class="trust-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-          </div>
-          <div>
-            <strong>Free delivery nationwide</strong>
-            <span>R0 delivery on all orders across South Africa.</span>
-          </div>
+      <section class="standards-bar" aria-label="Store commitments">
+        <div class="standard-item">
+          <span class="standard-num">01</span>
+          <strong>Free delivery nationwide</strong>
+          <span>R0 courier delivery on every order across South Africa, with no minimum spend.</span>
         </div>
-
-        <div class="trust-card">
-          <div class="trust-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-          </div>
-          <div>
-            <strong>SAHPRA-licensed supplier</strong>
-            <span>Supplied by EJ Surgical Solutions, serving doctors &amp; clinics across the Garden Route.</span>
-          </div>
+        <div class="standard-item">
+          <span class="standard-num">02</span>
+          <strong>SAHPRA-licensed supplier</strong>
+          <span>Supplied by EJ Surgical Solutions (Pty) Ltd, serving medical practices in the Garden Route.</span>
         </div>
-
-        <div class="trust-card">
-          <div class="trust-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
-          </div>
-          <div>
-            <strong>7-day returns</strong>
-            <span>Unused, unopened items in original packaging within 7 days of receipt.</span>
-          </div>
+        <div class="standard-item">
+          <span class="standard-num">03</span>
+          <strong>7-day unopened returns</strong>
+          <span>Unused, unopened items returned in original packaging within 7 days of receipt.</span>
         </div>
-
-        <div class="trust-card">
-          <div class="trust-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-          </div>
-          <div>
-            <strong>Direct local support</strong>
-            <span>Email or WhatsApp 081 736 1219 from George, Western Cape.</span>
-          </div>
+        <div class="standard-item">
+          <span class="standard-num">04</span>
+          <strong>Direct George dispatch</strong>
+          <span>Order and sizing assistance from our team via email or WhatsApp 081 736 1219.</span>
         </div>
       </section>
 
       <section class="section" aria-labelledby="home-featured-heading">
         <div class="section-head">
-          <h2 id="home-featured-heading">Best Sellers &amp; Featured</h2>
-          <a class="section-link" href="#/shop">View all ${PRODUCTS.length} products →</a>
+          <div>
+            <p class="eyebrow">Selected Catalogue</p>
+            <h2 id="home-featured-heading">Essential Instruments &amp; Home Care</h2>
+          </div>
+          <a class="section-link" href="#/shop">View all ${PRODUCTS.length} products <span aria-hidden="true">→</span></a>
         </div>
         <div class="product-grid">
-          ${featured.map(renderProductCard).join('')}
+          ${featured.map((p) => renderProductCard(p, true)).join('')}
         </div>
       </section>
 
-      <section class="section" aria-labelledby="home-repeat-heading">
+      <section class="section section-departments" aria-labelledby="home-cats-heading">
         <div class="section-head">
-          <h2 id="home-repeat-heading">Repeat Buys</h2>
-          <a class="section-link" href="#/shop/${encodeURIComponent('Repeat Buys')}">See all Repeat Buys →</a>
-        </div>
-        <div class="product-grid">
-          ${repeatBuys.map(renderProductCard).join('')}
-        </div>
-      </section>
-
-      <section class="section" aria-labelledby="home-cats-heading">
-        <div class="section-head">
-          <h2 id="home-cats-heading">Shop by Category</h2>
-          <a class="section-link" href="#/shop">Browse full catalogue →</a>
+          <div>
+            <p class="eyebrow">Departments</p>
+            <h2 id="home-cats-heading">Shop by Clinical Category</h2>
+          </div>
+          <a class="section-link" href="#/shop">Full catalogue <span aria-hidden="true">→</span></a>
         </div>
         <div class="cat-grid">
           ${categoryCards}
@@ -601,11 +747,9 @@
     if (!list.length) {
       gridEl.innerHTML = `
         <div class="empty-state">
-          <div class="empty-icon" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          </div>
+          <p class="eyebrow">No matches</p>
           <h2>No products found</h2>
-          <p>Try a different search term or clear your category filter.</p>
+          <p>Try a different search term or reset your department filter.</p>
           <button type="button" class="btn btn-primary" id="reset-shop-filters">Show all products</button>
         </div>
       `;
@@ -637,6 +781,7 @@
 
     app.innerHTML = `
       <div class="shop-header">
+        <p class="eyebrow">${shopState.category ? 'Department' : 'Complete Catalogue'}</p>
         <h1>${esc(shopState.category || 'All Products')}</h1>
         <p>${esc(validCol ? validCol.desc : 'Everyday home-care and medical essentials supplied by EJ Surgical Solutions. Prices in ZAR, VAT included, with free delivery nationwide.')}</p>
       </div>
@@ -703,6 +848,7 @@
     }
     const p = byId(id);
     if (!p) {
+      updateJsonLd(null);
       app.innerHTML = `
         <div class="empty-state">
           <h1>Product not found</h1>
@@ -712,6 +858,8 @@
       `;
       return;
     }
+
+    updateJsonLd(buildProductJsonLd(p));
 
     const isOptioned = hasOptions(p);
     const hasCompare = p.compare > 0;
@@ -730,13 +878,13 @@
       `
       : '';
 
-    const related = PRODUCTS.filter((x) => x.id !== p.id && x.type === p.type).slice(0, 4);
+    const related = PRODUCTS.filter((x) => x.id !== p.id && x.type === p.type).slice(0, 3);
 
     app.innerHTML = `
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="#/">Home</a>
         <span aria-hidden="true">/</span>
-        <a href="#/shop">Shop</a>
+        <a href="#/shop">Catalogue</a>
         <span aria-hidden="true">/</span>
         <a href="#/shop/${encodeURIComponent(p.type)}">${esc(p.type)}</a>
       </nav>
@@ -747,15 +895,17 @@
         </div>
 
         <div class="pd-panel">
-          <span class="pd-kicker">${esc(p.type)}</span>
+          <div class="pd-head-meta">
+            <span class="pd-kicker">${esc(p.type)}</span>
+            <span class="pd-sku">SKU ${esc(p.sku || p.id)}</span>
+          </div>
           <h1 class="pd-title">${esc(p.title)}</h1>
-          <p class="pd-sku">SKU: ${esc(p.sku || p.id)}</p>
 
           <div class="pd-price-box">
             <span class="pd-price">${R(p.price)}</span>
-            ${hasCompare ? `<span class="pd-was">was ${R(p.compare)}</span>` : ''}
+            ${hasCompare ? `<span class="pd-was">${R(p.compare)}</span>` : ''}
             ${savings > 0 ? `<span class="pd-save">Save R${savings}</span>` : ''}
-            <span class="pd-vat">ZAR · VAT included · Free delivery across South Africa</span>
+            <span class="pd-vat">ZAR · VAT included · Free courier delivery across South Africa</span>
           </div>
 
           <form id="pd-form" novalidate>
@@ -773,28 +923,31 @@
 
           <div class="pd-desc">${p.desc}</div>
 
-          <div class="pd-notes">
+          <dl class="pd-notes">
             <div class="pd-note-row">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-              <span><strong>Free delivery</strong> on all orders across South Africa (<a href="#/page/shipping-policy">Shipping policy</a>).</span>
+              <dt>Delivery</dt>
+              <dd>Free courier delivery on all orders across South Africa (<a href="#/page/shipping-policy">Shipping policy</a>).</dd>
             </div>
             <div class="pd-note-row">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
-              <span><strong>7-day returns</strong> from receipt for unused, unopened items in original packaging (<a href="#/page/returns-refunds">Returns policy</a>).</span>
+              <dt>Returns</dt>
+              <dd>7-day returns from receipt on unused, unopened items in original packaging (<a href="#/page/returns-refunds">Returns policy</a>).</dd>
             </div>
             <div class="pd-note-row">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-              <span>Supplied by <strong>EJ Surgical Solutions</strong>, a SAHPRA-licensed medical supplier serving doctors and clinics across the Garden Route.</span>
+              <dt>Provenance</dt>
+              <dd>Supplied by EJ Surgical Solutions (Pty) Ltd, a SAHPRA-licensed medical supplier in George, Western Cape.</dd>
             </div>
-          </div>
+          </dl>
         </div>
       </div>
 
       ${related.length ? `
         <section class="section" aria-labelledby="related-heading">
           <div class="section-head">
-            <h2 id="related-heading">More in ${esc(p.type)}</h2>
-            <a class="section-link" href="#/shop/${encodeURIComponent(p.type)}">View all →</a>
+            <div>
+              <p class="eyebrow">Related Supply</p>
+              <h2 id="related-heading">More in ${esc(p.type)}</h2>
+            </div>
+            <a class="section-link" href="#/shop/${encodeURIComponent(p.type)}">View all <span aria-hidden="true">→</span></a>
           </div>
           <div class="product-grid">
             ${related.map(renderProductCard).join('')}
@@ -859,29 +1012,32 @@
 
     if (!t.items.length) {
       app.innerHTML = `
-        <h1>Your cart</h1>
+        <div class="page-head">
+          <p class="eyebrow">Order</p>
+          <h1>Your cart</h1>
+        </div>
         <div class="empty-state">
-          <div class="empty-icon" aria-hidden="true">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
-          </div>
           <h2>Your cart is currently empty</h2>
-          <p>Explore our home-care and medical essentials — all orders include free delivery across South Africa.</p>
-          <a href="#/shop" class="btn btn-primary">Browse products</a>
+          <p>Explore our home-care and medical essentials — all orders include free courier delivery across South Africa.</p>
+          <a href="#/shop" class="btn btn-primary">Browse catalogue</a>
         </div>
       `;
       return;
     }
 
     app.innerHTML = `
-      <h1>Your cart (${t.count} ${t.count === 1 ? 'item' : 'items'})</h1>
+      <div class="page-head">
+        <p class="eyebrow">Order Review</p>
+        <h1>Your cart <span class="head-count">(${t.count} ${t.count === 1 ? 'item' : 'items'})</span></h1>
+      </div>
       <div class="cart-layout">
-        <section class="panel" aria-label="Cart items">
+        <section class="cart-main" aria-label="Cart items">
           <div class="cart-list">
             ${t.items.map(renderCartItemHTML).join('')}
           </div>
         </section>
 
-        <aside class="panel" aria-label="Order summary">
+        <aside class="panel summary-panel" aria-label="Order summary">
           <h2>Order summary</h2>
           <div class="summary-rows">
             <div class="summary-row"><span>Subtotal</span><strong>${R(t.sub)}</strong></div>
@@ -892,7 +1048,7 @@
             <a href="#/checkout" class="btn btn-primary btn-block">Proceed to checkout</a>
             <a href="#/shop" class="btn btn-outline btn-block">Continue shopping</a>
           </div>
-          <p class="muted" style="font-size:0.84rem;margin:14px 0 0">
+          <p class="summary-footnote">
             Free delivery on all orders · 7-day returns on unused, unopened items in original packaging.
           </p>
         </aside>
@@ -959,12 +1115,15 @@
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="#/cart">← Back to cart</a>
       </nav>
-      <h1>Checkout</h1>
+      <div class="page-head">
+        <p class="eyebrow">Dispatch &amp; Payment</p>
+        <h1>Checkout</h1>
+      </div>
 
       <div class="checkout-grid">
-        <form id="checkout-form" class="panel" novalidate>
+        <form id="checkout-form" class="checkout-form" novalidate>
           <div class="form-section">
-            <h2>1. Contact details</h2>
+            <h2><span class="step-num">01</span> Contact details</h2>
             <div class="form-grid">
               <div class="field">
                 <label for="f-name">Full name <span class="req" aria-hidden="true">*</span></label>
@@ -972,7 +1131,7 @@
                 <p class="field-error" id="err-name" role="alert" hidden></p>
               </div>
             </div>
-            <div class="form-grid two-col" style="margin-top:14px">
+            <div class="form-grid two-col form-row-gap">
               <div class="field">
                 <label for="f-phone">Phone / WhatsApp <span class="req" aria-hidden="true">*</span></label>
                 <input id="f-phone" name="phone" type="tel" required autocomplete="tel" placeholder="e.g. 082 123 4567">
@@ -987,7 +1146,7 @@
           </div>
 
           <div class="form-section">
-            <h2>2. Delivery address (South Africa)</h2>
+            <h2><span class="step-num">02</span> Delivery address (South Africa)</h2>
             <div class="form-grid">
               <div class="field">
                 <label for="f-street">Street address <span class="req" aria-hidden="true">*</span></label>
@@ -995,7 +1154,7 @@
                 <p class="field-error" id="err-street" role="alert" hidden></p>
               </div>
             </div>
-            <div class="form-grid two-col" style="margin-top:14px">
+            <div class="form-grid two-col form-row-gap">
               <div class="field">
                 <label for="f-city">Suburb &amp; Town / City <span class="req" aria-hidden="true">*</span></label>
                 <input id="f-city" name="city" type="text" required autocomplete="address-level2" placeholder="e.g. Heatherlands, George">
@@ -1007,7 +1166,7 @@
                 <p class="field-error" id="err-postal" role="alert" hidden></p>
               </div>
             </div>
-            <div class="form-grid" style="margin-top:14px">
+            <div class="form-grid form-row-gap">
               <div class="field">
                 <label for="f-notes">Delivery notes (optional)</label>
                 <textarea id="f-notes" name="notes" rows="2" placeholder="Gate code, estate instructions, or preferred delivery note"></textarea>
@@ -1016,7 +1175,7 @@
           </div>
 
           <div class="form-section">
-            <h2>3. Payment method</h2>
+            <h2><span class="step-num">03</span> Payment method</h2>
             <div class="pay-options" role="radiogroup" aria-label="Payment method">
               ${payHtml}
             </div>
@@ -1025,15 +1184,15 @@
             </div>
           </div>
 
-          <button type="submit" class="btn btn-primary btn-block" style="min-height:50px;font-size:1.02rem">
+          <button type="submit" class="btn btn-primary btn-block checkout-submit">
             Place order · <span id="checkout-btn-total">${R(t.total)}</span>
           </button>
-          <p class="muted" style="font-size:0.84rem;margin:10px 0 0;text-align:center">
-            Free delivery nationwide · Prices in ZAR incl. VAT
+          <p class="checkout-footnote">
+            Free courier delivery nationwide · Prices in ZAR incl. VAT
           </p>
         </form>
 
-        <aside class="panel" id="checkout-summary-box" aria-label="Order summary">
+        <aside class="panel summary-panel" id="checkout-summary-box" aria-label="Order summary">
           ${renderCheckoutSummaryHtml(t)}
         </aside>
       </div>
@@ -1320,31 +1479,35 @@
     }
 
     app.innerHTML = `
-      <div class="done-banner">
-        <h1>Thank you! Order ${esc(o.no)} created</h1>
-        <p>Payment method: <strong>${esc(payMethod.label)}</strong> · Total: <strong>${R(o.total)}</strong> (Free delivery)</p>
+      <div class="done-wrap">
+        <div class="done-banner">
+          <p class="eyebrow">Order Recorded</p>
+          <h1>Thank you — Order ${esc(o.no)} is ready</h1>
+          <p>Payment method: <strong>${esc(payMethod.label)}</strong> · Total: <strong>${R(o.total)}</strong> (Free courier delivery)</p>
+        </div>
+
+        <section class="step-card" aria-labelledby="done-step1-heading">
+          <span class="step-kicker">Step 01 · Dispatch Confirmation</span>
+          <h2 id="done-step1-heading">Send us your order summary</h2>
+          <p class="muted step-intro">Send via WhatsApp or Email below so our George dispatch desk can confirm stock and book your free courier delivery:</p>
+          <div class="done-actions">
+            <a class="btn btn-primary" id="wa" href="${waHref}" target="_blank" rel="noopener">Send on WhatsApp</a>
+            <a class="btn btn-outline" id="mail" href="${mailHref}">Send via Email</a>
+            <button type="button" class="btn btn-outline" data-copy-order>Copy order summary</button>
+          </div>
+        </section>
+
+        ${step2Html}
+
+        <section class="step-card" aria-labelledby="done-summary-heading">
+          <span class="step-kicker">Reference Copy</span>
+          <h2 id="done-summary-heading">Full order summary</h2>
+          <pre class="order-pre">${esc(o.msg)}</pre>
+          <div class="done-actions">
+            <a href="#/shop" class="btn btn-outline">Return to catalogue</a>
+          </div>
+        </section>
       </div>
-
-      <section class="step-card" aria-labelledby="done-step1-heading">
-        <span class="step-kicker">Step 1 · Send your order</span>
-        <h2 id="done-step1-heading">Send us your order summary</h2>
-        <p class="muted" style="margin:0">Tap WhatsApp or Email below so we can confirm stock and arrange your free delivery:</p>
-        <div class="done-actions">
-          <a class="btn btn-whatsapp" id="wa" href="${waHref}" target="_blank" rel="noopener">Send on WhatsApp</a>
-          <a class="btn btn-primary" id="mail" href="${mailHref}">Email order</a>
-          <button type="button" class="btn btn-outline" data-copy-order>Copy order summary</button>
-        </div>
-      </section>
-
-      ${step2Html}
-
-      <section class="step-card" aria-labelledby="done-summary-heading">
-        <h2 id="done-summary-heading">Full order summary</h2>
-        <pre class="order-pre">${esc(o.msg)}</pre>
-        <div class="done-actions">
-          <a href="#/shop" class="btn btn-outline">Continue shopping</a>
-        </div>
-      </section>
     `;
 
     const copyOrderBtn = app.querySelector('[data-copy-order]');
@@ -1397,27 +1560,34 @@
     switch (section) {
       case '':
         renderHome();
+        updateJsonLd(buildHomeJsonLd());
         break;
       case 'shop':
+        updateJsonLd(null);
         renderShop(param);
         break;
       case 'product':
         renderProduct(param);
         break;
       case 'cart':
+        updateJsonLd(null);
         renderCartPage();
         break;
       case 'checkout':
+        updateJsonLd(null);
         renderCheckout();
         break;
       case 'done':
+        updateJsonLd(null);
         renderDone();
         break;
       case 'page':
+        updateJsonLd(null);
         renderPage(param);
         break;
       default:
         renderHome();
+        updateJsonLd(buildHomeJsonLd());
         break;
     }
 

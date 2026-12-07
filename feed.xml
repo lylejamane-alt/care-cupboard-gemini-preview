@@ -1,0 +1,808 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Preview product feed (noindex / testing preview) for EJ Surgical Solutions – Care Cupboard. This feed is for preview only and has not been submitted to Google Merchant Center. -->
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+  <channel>
+    <title>EJ Surgical Solutions – Care Cupboard</title>
+    <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/</link>
+    <description>Home-care and medical essentials supplied by EJ Surgical Solutions (Pty) Ltd in George, Western Cape, South Africa. Prices in ZAR including VAT with free delivery nationwide and 7-day returns on unused, unopened items in original packaging.</description>
+    <item>
+      <g:id>home-heart-check-bundle</g:id>
+      <title>Home Heart-Check Bundle – Upper-Arm BP Monitor + Fingertip Pulse Oximeter</title>
+      <description>Monitor your blood pressure, pulse rate and blood oxygen readings at home with one convenient kit — ideal for keeping a regular log of readings to share with your doctor. Includes a Rossmax upper-arm blood pressure monitor and a fingertip pulse oximeter with carry pouch. Simple one-button operation with a large, easy-to-read display. Not intended to diagnose or treat any condition. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/home-heart-check-bundle</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/home-heart-check-bundle.jpg</g:image_link>
+      <g:price>799.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-BND-HEART</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; Biometric Monitors</g:google_product_category>
+      <g:product_type>Health Monitors</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>rossmax-upper-arm-bp-monitor-ch155f</g:id>
+      <title>Rossmax CH155F Upper-Arm Blood Pressure Monitor</title>
+      <description>The Rossmax CH155F upper-arm blood pressure monitor makes everyday blood pressure and pulse checks straightforward at home, with built-in memory so you can record readings to share with your healthcare provider. Simple one-button upper-arm operation with a clear display. Built-in memory to keep track of past readings. Battery operated for convenient home use. Not intended to diagnose or treat any condition. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/rossmax-upper-arm-bp-monitor-ch155f</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/rossmax-upper-arm-bp-monitor-ch155f.jpg</g:image_link>
+      <g:price>449.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-BP-CH155F</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; Biometric Monitors &gt; Blood Pressure Monitors</g:google_product_category>
+      <g:product_type>Health Monitors</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>fingertip-pulse-oximeter-cms50dl</g:id>
+      <title>Fingertip Pulse Oximeter (CMS50DL) with Pouch</title>
+      <description>Compact CMS50DL clip-on fingertip pulse oximeter that displays your blood oxygen reading (SpO2) and pulse rate in seconds. Easy clip-on fingertip design for quick spot checks at home or away. Lightweight unit supplied with a carry pouch to keep in a bag or bedside drawer. For general wellness monitoring; not for medical decisions or diagnosis. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/fingertip-pulse-oximeter-cms50dl</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/fingertip-pulse-oximeter-cms50dl.jpg</g:image_link>
+      <g:price>299.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-OX-CMS50DL</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; Biometric Monitors &gt; Pulse Oximeters</g:google_product_category>
+      <g:product_type>Health Monitors</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>toilet-seat-raiser-basic</g:id>
+      <title>Raised Toilet Seat – Basic</title>
+      <description>This basic raised toilet seat adds height to a standard toilet so sitting down and standing up takes less effort — a practical bathroom aid for older family members or during recovery after an operation. Simple to fit onto a standard toilet. Lightweight design that is easy to clean. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/toilet-seat-raiser-basic</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/toilet-seat-raiser-basic.jpg</g:image_link>
+      <g:price>599.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-BTH-RAISER</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; Mobility &amp; Accessibility &gt; Accessibility Furniture &amp; Fixtures</g:google_product_category>
+      <g:product_type>Bathroom Aids</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>shower-chair-height-adjustable</g:id>
+      <title>Height-Adjustable Shower Chair</title>
+      <description>A steady height-adjustable shower chair designed so showering can be done comfortably while seated. Adjustable legs to set a comfortable seat height. Non-slip feet for steady placement in the shower. Rust-resistant frame that is easy to wipe clean. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/shower-chair-height-adjustable</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/shower-chair-height-adjustable.jpg</g:image_link>
+      <g:price>849.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-BTH-SHWCHAIR</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; Mobility &amp; Accessibility &gt; Accessibility Furniture &amp; Fixtures &gt; Shower Benches &amp; Seats</g:google_product_category>
+      <g:product_type>Bathroom Aids</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>folding-walking-frame-front-wheels</g:id>
+      <title>Folding Walking Frame with Front Wheels (FS912L)</title>
+      <description>The FS912L folding walking frame with front wheels provides lightweight support for easier indoor walking at home. Front wheels for smoother, easier indoor movement. Height-adjustable frame to suit the user. Folds flat for compact home storage and car trips. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/folding-walking-frame-front-wheels</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/folding-walking-frame-front-wheels.jpg</g:image_link>
+      <g:price>799.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-MOB-FS912L</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; Mobility &amp; Accessibility &gt; Walking Aids &gt; Walkers</g:google_product_category>
+      <g:product_type>Mobility Aids</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>commode-height-adjustable</g:id>
+      <title>Height-Adjustable Commode Chair</title>
+      <description>A sturdy height-adjustable bedside commode chair designed for convenient night-time use and for family members who find getting to the bathroom difficult. Adjustable height for comfortable sitting and standing. Removable bucket for straightforward emptying and cleaning. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/commode-height-adjustable</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/commode-height-adjustable.jpg</g:image_link>
+      <g:price>1299.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-BTH-COMMODE</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; Mobility &amp; Accessibility &gt; Accessibility Furniture &amp; Fixtures</g:google_product_category>
+      <g:product_type>Bathroom Aids</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>linen-savers-60x90-20s</g:id>
+      <title>Linen Savers / Underpads 60 x 90 cm – 20 Pack</title>
+      <description>Disposable 60 x 90 cm linen savers (underpads) that help keep beds, chairs and car seats dry — handy for home carers, new moms and pet owners. Pack of 20 disposable underpads measuring 60 x 90 cm. Absorbent 6-ply construction with a waterproof backing. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/linen-savers-60x90-20s</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/linen-savers-60x90-20s.jpg</g:image_link>
+      <g:price>119.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-INC-LINSAV20</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; Incontinence Aids</g:google_product_category>
+      <g:product_type>Incontinence &amp; Carer</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>adult-nappies-30-pack-M</g:id>
+      <g:item_group_id>adult-nappies-30-pack</g:item_group_id>
+      <title>Adult Nappies – 30 Pack (M / L / XL)</title>
+      <description>Soft, breathable disposable adult nappies for comfortable day and night incontinence care, delivered to your door in discreet packaging. Pack of 30 adult nappies — available in sizes M, L and XL (select your size before adding to cart). Built-in leak guards and refastenable tabs for a secure fit. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/adult-nappies-30-pack</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/adult-nappies-30-pack.jpg</g:image_link>
+      <g:price>349.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-INC-NAP30</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:size>M</g:size>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; Incontinence Aids</g:google_product_category>
+      <g:product_type>Incontinence &amp; Carer</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>adult-nappies-30-pack-L</g:id>
+      <g:item_group_id>adult-nappies-30-pack</g:item_group_id>
+      <title>Adult Nappies – 30 Pack (M / L / XL)</title>
+      <description>Soft, breathable disposable adult nappies for comfortable day and night incontinence care, delivered to your door in discreet packaging. Pack of 30 adult nappies — available in sizes M, L and XL (select your size before adding to cart). Built-in leak guards and refastenable tabs for a secure fit. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/adult-nappies-30-pack</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/adult-nappies-30-pack.jpg</g:image_link>
+      <g:price>349.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-INC-NAP30</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:size>L</g:size>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; Incontinence Aids</g:google_product_category>
+      <g:product_type>Incontinence &amp; Carer</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>adult-nappies-30-pack-XL</g:id>
+      <g:item_group_id>adult-nappies-30-pack</g:item_group_id>
+      <title>Adult Nappies – 30 Pack (M / L / XL)</title>
+      <description>Soft, breathable disposable adult nappies for comfortable day and night incontinence care, delivered to your door in discreet packaging. Pack of 30 adult nappies — available in sizes M, L and XL (select your size before adding to cart). Built-in leak guards and refastenable tabs for a secure fit. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/adult-nappies-30-pack</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/adult-nappies-30-pack.jpg</g:image_link>
+      <g:price>349.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-INC-NAP30</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:size>XL</g:size>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; Incontinence Aids</g:google_product_category>
+      <g:product_type>Incontinence &amp; Carer</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>nitrile-gloves-100-XS</g:id>
+      <g:item_group_id>nitrile-gloves-100</g:item_group_id>
+      <title>Nitrile Examination Gloves – Box of 100 (powder-free)</title>
+      <description>Disposable powder-free, latex-free nitrile examination gloves suitable for home caregiving, personal care, cleaning and cooking. Box of 100 powder-free, latex-free nitrile gloves with a comfortable fit. Available in sizes XS, S, M, L and XL. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/nitrile-gloves-100</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/nitrile-gloves-100.jpg</g:image_link>
+      <g:price>139.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-PPE-GLNPFL</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:size>XS</g:size>
+      <g:google_product_category>Business &amp; Industrial &gt; Work Safety Protective Gear &gt; Safety Gloves</g:google_product_category>
+      <g:product_type>Incontinence &amp; Carer</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>nitrile-gloves-100-S</g:id>
+      <g:item_group_id>nitrile-gloves-100</g:item_group_id>
+      <title>Nitrile Examination Gloves – Box of 100 (powder-free)</title>
+      <description>Disposable powder-free, latex-free nitrile examination gloves suitable for home caregiving, personal care, cleaning and cooking. Box of 100 powder-free, latex-free nitrile gloves with a comfortable fit. Available in sizes XS, S, M, L and XL. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/nitrile-gloves-100</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/nitrile-gloves-100.jpg</g:image_link>
+      <g:price>139.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-PPE-GLNPFL</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:size>S</g:size>
+      <g:google_product_category>Business &amp; Industrial &gt; Work Safety Protective Gear &gt; Safety Gloves</g:google_product_category>
+      <g:product_type>Incontinence &amp; Carer</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>nitrile-gloves-100-M</g:id>
+      <g:item_group_id>nitrile-gloves-100</g:item_group_id>
+      <title>Nitrile Examination Gloves – Box of 100 (powder-free)</title>
+      <description>Disposable powder-free, latex-free nitrile examination gloves suitable for home caregiving, personal care, cleaning and cooking. Box of 100 powder-free, latex-free nitrile gloves with a comfortable fit. Available in sizes XS, S, M, L and XL. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/nitrile-gloves-100</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/nitrile-gloves-100.jpg</g:image_link>
+      <g:price>139.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-PPE-GLNPFL</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:size>M</g:size>
+      <g:google_product_category>Business &amp; Industrial &gt; Work Safety Protective Gear &gt; Safety Gloves</g:google_product_category>
+      <g:product_type>Incontinence &amp; Carer</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>nitrile-gloves-100-L</g:id>
+      <g:item_group_id>nitrile-gloves-100</g:item_group_id>
+      <title>Nitrile Examination Gloves – Box of 100 (powder-free)</title>
+      <description>Disposable powder-free, latex-free nitrile examination gloves suitable for home caregiving, personal care, cleaning and cooking. Box of 100 powder-free, latex-free nitrile gloves with a comfortable fit. Available in sizes XS, S, M, L and XL. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/nitrile-gloves-100</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/nitrile-gloves-100.jpg</g:image_link>
+      <g:price>139.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-PPE-GLNPFL</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:size>L</g:size>
+      <g:google_product_category>Business &amp; Industrial &gt; Work Safety Protective Gear &gt; Safety Gloves</g:google_product_category>
+      <g:product_type>Incontinence &amp; Carer</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>nitrile-gloves-100-XL</g:id>
+      <g:item_group_id>nitrile-gloves-100</g:item_group_id>
+      <title>Nitrile Examination Gloves – Box of 100 (powder-free)</title>
+      <description>Disposable powder-free, latex-free nitrile examination gloves suitable for home caregiving, personal care, cleaning and cooking. Box of 100 powder-free, latex-free nitrile gloves with a comfortable fit. Available in sizes XS, S, M, L and XL. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/nitrile-gloves-100</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/nitrile-gloves-100.jpg</g:image_link>
+      <g:price>139.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-PPE-GLNPFL</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:size>XL</g:size>
+      <g:google_product_category>Business &amp; Industrial &gt; Work Safety Protective Gear &gt; Safety Gloves</g:google_product_category>
+      <g:product_type>Incontinence &amp; Carer</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>island-dressings-30</g:id>
+      <title>Adhesive Island Wound Dressings – 30 Pack</title>
+      <description>Soft adhesive island wound dressings with a non-stick absorbent pad for covering minor cuts, grazes and routine dressing changes at home. Value pack of 30 adhesive island wound dressings. Soft adhesive border with a central non-stick absorbent pad. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/island-dressings-30</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/island-dressings-30.jpg</g:image_link>
+      <g:price>149.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-FA-DRSWA30</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; First Aid &gt; Medical Tape &amp; Bandages</g:google_product_category>
+      <g:product_type>First Aid &amp; Wound Care</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>plaster-strips-100</g:id>
+      <title>Plaster Strips – Box of 100</title>
+      <description>Everyday adhesive plaster strips for covering small cuts and scrapes — a practical value box of 100 for home and travel first aid. Box of 100 everyday adhesive plaster strips. Handy to keep in the kitchen, car or school bag. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/plaster-strips-100</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/plaster-strips-100.jpg</g:image_link>
+      <g:price>69.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-FA-PLAS100</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; First Aid &gt; Medical Tape &amp; Bandages</g:google_product_category>
+      <g:product_type>First Aid &amp; Wound Care</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>gauze-swabs-50x50-100</g:id>
+      <title>Gauze Swabs 50 x 50 mm – 100 Pack</title>
+      <description>8-ply cotton gauze swabs (50 x 50 mm) for cleaning and covering minor wounds during home first aid and wound care. Pack of 100 cotton gauze swabs measuring 50 x 50 mm. 8-ply cotton construction suited to home first aid boxes. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/gauze-swabs-50x50-100</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/gauze-swabs-50x50-100.jpg</g:image_link>
+      <g:price>39.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-FA-GS5050</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; First Aid &gt; Medical Tape &amp; Bandages</g:google_product_category>
+      <g:product_type>First Aid &amp; Wound Care</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>alcohol-swabs-200</g:id>
+      <title>Alcohol Swabs – Box of 200</title>
+      <description>Individually wrapped isopropyl alcohol swabs for hygienic skin preparation and wiping down small equipment at home. Box of 200 individually wrapped isopropyl alcohol swabs. Suitable for cleaning skin before finger-prick tests or injections, and for wiping small devices. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/alcohol-swabs-200</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/alcohol-swabs-200.jpg</g:image_link>
+      <g:price>45.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-FA-ASWB200</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; First Aid &gt; Antiseptics &amp; Cleaning Supplies</g:google_product_category>
+      <g:product_type>First Aid &amp; Wound Care</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>cotton-wool-500g</g:id>
+      <title>Cotton Wool Roll – 500 g</title>
+      <description>Large 500 g roll of soft, absorbent cotton wool for everyday first aid, baby care and personal care at home. Generous 500 g roll offering practical value compared with small packs. Soft, absorbent cotton wool for household and family care. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/cotton-wool-500g</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/cotton-wool-500g.jpg</g:image_link>
+      <g:price>129.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-FA-COTW500</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; First Aid</g:google_product_category>
+      <g:product_type>First Aid &amp; Wound Care</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>ice-pack-22cm</g:id>
+      <title>Cold / Ice Pack 22 cm</title>
+      <description>Reusable 22 cm cold and ice pack for soothing everyday bumps, sprains and after-sport aches at home. 22 cm reusable cold pack for household and sports first aid. Store in the freezer so it is chilled and ready when needed. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/ice-pack-22cm</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/ice-pack-22cm.jpg</g:image_link>
+      <g:price>69.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-FA-ICE22</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; First Aid &gt; Hot &amp; Cold Therapies &gt; Ice Packs</g:google_product_category>
+      <g:product_type>First Aid &amp; Wound Care</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>pill-organiser-14-grid</g:id>
+      <title>Weekly Pill Organiser – 14 Compartments (AM/PM)</title>
+      <description>Keep daily doses organised across the week with this 14-compartment AM/PM pill organiser, making it easy to see at a glance whether a dose has been taken. 14 compartments with morning (AM) and evening (PM) sections for each day of the week. Snap-shut lids to help keep compartments closed. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/pill-organiser-14-grid</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/pill-organiser-14-grid.jpg</g:image_link>
+      <g:price>79.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-DL-PILL14</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; Pillboxes</g:google_product_category>
+      <g:product_type>Daily Living</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>home-family-first-aid-kit</g:id>
+      <title>Home / Family First Aid Kit</title>
+      <description>An essential home and family first aid kit packed in a portable carry bag with handles, keeping everyday supplies together when minor injuries happen. Includes bandages, dressings, plasters and everyday first aid items. Carry bag with handles — easy to store at home, in the car or in a sports bag. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/home-family-first-aid-kit</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/home-family-first-aid-kit.jpg</g:image_link>
+      <g:price>449.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-FA-KITHOME</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; First Aid &gt; First Aid Kits</g:google_product_category>
+      <g:product_type>First Aid &amp; Wound Care</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>carer-monthly-box</g:id>
+      <title>Carer Monthly Box – Nappies, Underpads, Gloves &amp; Wipes</title>
+      <description>A practical monthly supply bundle of everyday essentials for home carers, delivered together in one box and easy to reorder when needed. 30 adult nappies (choose size). 20 disposable linen savers. 1 box of 100 nitrile gloves. 50 adult wet wipes. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/carer-monthly-box</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/carer-monthly-box.jpg</g:image_link>
+      <g:price>699.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-BND-CARER</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; Incontinence Aids</g:google_product_category>
+      <g:product_type>Bundles</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>wound-care-refill-kit</g:id>
+      <title>Wound-Care &amp; First Aid Refill Kit</title>
+      <description>Restock your home first aid box in one go with this practical wound-care and first aid refill kit. 100 plasters. 30 island dressings. 100 gauze swabs. 2 crepe bandages. 200 alcohol swabs. 1 cold pack. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/wound-care-refill-kit</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/wound-care-refill-kit.jpg</g:image_link>
+      <g:price>299.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-BND-WOUND</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; First Aid &gt; First Aid Kits</g:google_product_category>
+      <g:product_type>Bundles</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+    <item>
+      <g:id>daily-meds-kit</g:id>
+      <title>Daily Meds Kit – Pill Organiser, Alcohol Swabs &amp; Digital Thermometer</title>
+      <description>A practical starter bundle for organising daily medicines and basic home health checks in one convenient kit. 14-compartment weekly pill organiser. 200 alcohol swabs. Digital thermometer. Free delivery across South Africa. 7-day returns from receipt on unused, unopened items in original packaging.</description>
+      <link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/product/daily-meds-kit</link>
+      <g:image_link>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/img/daily-meds-kit.jpg</g:image_link>
+      <g:price>149.00 ZAR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>EJ Surgical Solutions</g:brand>
+      <g:mpn>CC-BND-MEDS</g:mpn>
+      <g:identifier_exists>false</g:identifier_exists>
+      <g:google_product_category>Health &amp; Beauty &gt; Health Care &gt; Pillboxes</g:google_product_category>
+      <g:product_type>Bundles</g:product_type>
+      <g:shipping>
+        <g:country>ZA</g:country>
+        <g:service>Standard Courier</g:service>
+        <g:price>0.00 ZAR</g:price>
+      </g:shipping>
+      <g:return_policy_label>7-day unused unopened</g:return_policy_label>
+      <g:returns>
+        <g:country>ZA</g:country>
+        <g:item_condition>NEW</g:item_condition>
+        <g:window_type>FINITE_RETURN_WINDOW</g:window_type>
+        <g:window_days>7</g:window_days>
+        <g:outcome>REFUND</g:outcome>
+        <g:policy_url>https://lylejamane-alt.github.io/care-cupboard-gemini-preview/#/page/returns-refunds</g:policy_url>
+      </g:returns>
+    </item>
+  </channel>
+</rss>
