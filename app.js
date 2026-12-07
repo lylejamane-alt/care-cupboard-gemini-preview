@@ -47,6 +47,8 @@
   const CART_KEY = 'cc_cart_v2';
   const LEGACY_CART_KEY = 'cc_cart';
   const LAST_ORDER_KEY = 'cc_last';
+  const DELIVERY_FEE = 99;
+  const FREE_DELIVERY_MIN = 750;
 
   const $ = (id) => document.getElementById(id);
   const app = $('app');
@@ -193,7 +195,7 @@
           '@type': 'OfferShippingDetails',
           shippingRate: {
             '@type': 'MonetaryAmount',
-            value: '0.00',
+            value: '99.00',
             currency: 'ZAR'
           },
           shippingDestination: {
@@ -317,6 +319,32 @@
     return clean;
   }
 
+  function shippingForSubtotal(sub) {
+    if (!sub || sub <= 0) return 0;
+    return sub >= FREE_DELIVERY_MIN ? 0 : DELIVERY_FEE;
+  }
+
+  function deliveryValueHtml(ship) {
+    return ship === 0
+      ? '<span class="free-tag">Free</span>'
+      : `<span>${R(ship)}</span>`;
+  }
+
+  function deliveryLineText(ship) {
+    return ship === 0 ? 'FREE' : R(ship);
+  }
+
+  function amountToFreeDelivery(sub) {
+    return Math.round((FREE_DELIVERY_MIN - sub) * 100) / 100;
+  }
+
+  function deliveryFootnote(t) {
+    if (t.ship === 0) {
+      return 'Free delivery on orders of R750 or more · 7-day returns on unused, unopened items in original packaging.';
+    }
+    return `R99 delivery on orders under R750 · Add ${R(amountToFreeDelivery(t.sub))} more for free delivery · 7-day returns on unused, unopened items in original packaging.`;
+  }
+
   function cartTotals() {
     const cart = getCart();
     const items = [];
@@ -341,9 +369,10 @@
       });
     }
 
-    // Free delivery on all orders across South Africa
-    const ship = 0;
-    return { items, count, sub, ship, total: sub };
+    // R99 delivery under R750, free at R750 and above
+    const ship = shippingForSubtotal(sub);
+    const total = Math.round((sub + ship) * 100) / 100;
+    return { items, count, sub, ship, total };
   }
 
   function addToCart(id, qty, opt) {
@@ -423,7 +452,9 @@
       document.body.classList.remove('has-mobile-bar');
     } else {
       const itemWord = t.count === 1 ? '1 item' : `${t.count} items`;
-      mbarMeta.textContent = `${itemWord} · Free delivery`;
+      mbarMeta.textContent = t.ship === 0
+        ? `${itemWord} · Free delivery`
+        : `${itemWord} · R99 delivery`;
       mbarTotal.textContent = R(t.total);
       mobileBar.hidden = false;
       document.body.classList.add('has-mobile-bar');
@@ -483,7 +514,7 @@
         <div class="empty-state drawer-empty">
           <p class="eyebrow">Cart</p>
           <h3>Your cart is empty</h3>
-          <p>Browse home-care essentials with free courier delivery anywhere in South Africa.</p>
+          <p>Browse home-care essentials. Delivery is R99 on orders under R750, and free from R750, anywhere in South Africa.</p>
           <a href="#/shop" class="btn btn-primary" data-close-drawer>Browse catalogue</a>
         </div>
       `;
@@ -497,7 +528,7 @@
     drawerFooter.innerHTML = `
       <div class="summary-rows">
         <div class="summary-row"><span>Subtotal</span><strong>${R(t.sub)}</strong></div>
-        <div class="summary-row"><span>Delivery (SA nationwide)</span><span class="free-tag">Free</span></div>
+        <div class="summary-row"><span>Delivery (SA nationwide)</span>${deliveryValueHtml(t.ship)}</div>
         <div class="summary-row total"><span>Total (incl. VAT)</span><span>${R(t.total)}</span></div>
       </div>
       <div class="summary-actions">
@@ -629,7 +660,7 @@
         <div class="hero-copy">
           <p class="eyebrow">SAHPRA-Licensed Medical Supplier · George, Western Cape</p>
           <h1>Clinical-grade home care, supplied directly to your door.</h1>
-          <p class="hero-lead">Blood pressure monitors, pulse oximeters, wound dressings, carer supplies and bathroom mobility aids — sourced by EJ Surgical Solutions, serving doctors and clinics across the Garden Route, with free delivery anywhere in South Africa.</p>
+          <p class="hero-lead">Blood pressure monitors, pulse oximeters, wound dressings, carer supplies and bathroom mobility aids — sourced by EJ Surgical Solutions, serving doctors and clinics across the Garden Route. Courier delivery across South Africa is R99 on orders under R750, and free from R750.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#/shop">Browse catalogue</a>
             <a class="btn btn-outline" href="#/shop/Bundles">View care bundles</a>
@@ -655,8 +686,8 @@
       <section class="standards-bar" aria-label="Store commitments">
         <div class="standard-item">
           <span class="standard-num">01</span>
-          <strong>Free delivery nationwide</strong>
-          <span>R0 courier delivery on every order across South Africa, with no minimum spend.</span>
+          <strong>Nationwide courier delivery</strong>
+          <span>R99 delivery on orders under R750, and free delivery from R750, anywhere in South Africa.</span>
         </div>
         <div class="standard-item">
           <span class="standard-num">02</span>
@@ -742,7 +773,7 @@
     const filterNote = shopState.query.trim()
       ? ` matching “${esc(shopState.query.trim())}”`
       : '';
-    countEl.innerHTML = `Showing <strong>${label}</strong>${filterNote} · All prices in ZAR, incl. VAT · Free delivery`;
+    countEl.innerHTML = `Showing <strong>${label}</strong>${filterNote} · All prices in ZAR, incl. VAT · R99 delivery under R750, free from R750`;
 
     if (!list.length) {
       gridEl.innerHTML = `
@@ -783,7 +814,7 @@
       <div class="shop-header">
         <p class="eyebrow">${shopState.category ? 'Department' : 'Complete Catalogue'}</p>
         <h1>${esc(shopState.category || 'All Products')}</h1>
-        <p>${esc(validCol ? validCol.desc : 'Everyday home-care and medical essentials supplied by EJ Surgical Solutions. Prices in ZAR, VAT included, with free delivery nationwide.')}</p>
+        <p>${esc(validCol ? validCol.desc : 'Everyday home-care and medical essentials supplied by EJ Surgical Solutions. Prices in ZAR, VAT included. Delivery is R99 on orders under R750, and free from R750.')}</p>
       </div>
 
       <div class="chips-scroller" role="navigation" aria-label="Product categories">
@@ -905,7 +936,7 @@
             <span class="pd-price">${R(p.price)}</span>
             ${hasCompare ? `<span class="pd-was">${R(p.compare)}</span>` : ''}
             ${savings > 0 ? `<span class="pd-save">Save R${savings}</span>` : ''}
-            <span class="pd-vat">ZAR · VAT included · Free courier delivery across South Africa</span>
+            <span class="pd-vat">ZAR · VAT included · R99 delivery under R750, free from R750</span>
           </div>
 
           <form id="pd-form" novalidate>
@@ -926,7 +957,7 @@
           <dl class="pd-notes">
             <div class="pd-note-row">
               <dt>Delivery</dt>
-              <dd>Free courier delivery on all orders across South Africa (<a href="#/page/shipping-policy">Shipping policy</a>).</dd>
+              <dd>R99 courier delivery on orders under R750, free from R750, across South Africa (<a href="#/page/shipping-policy">Shipping policy</a>).</dd>
             </div>
             <div class="pd-note-row">
               <dt>Returns</dt>
@@ -1018,7 +1049,7 @@
         </div>
         <div class="empty-state">
           <h2>Your cart is currently empty</h2>
-          <p>Explore our home-care and medical essentials — all orders include free courier delivery across South Africa.</p>
+          <p>Explore our home-care and medical essentials. Delivery is R99 on orders under R750, and free from R750, across South Africa.</p>
           <a href="#/shop" class="btn btn-primary">Browse catalogue</a>
         </div>
       `;
@@ -1041,7 +1072,7 @@
           <h2>Order summary</h2>
           <div class="summary-rows">
             <div class="summary-row"><span>Subtotal</span><strong>${R(t.sub)}</strong></div>
-            <div class="summary-row"><span>Delivery (SA nationwide)</span><span class="free-tag">Free</span></div>
+            <div class="summary-row"><span>Delivery (SA nationwide)</span>${deliveryValueHtml(t.ship)}</div>
             <div class="summary-row total"><span>Total (incl. VAT)</span><span>${R(t.total)}</span></div>
           </div>
           <div class="summary-actions">
@@ -1049,7 +1080,7 @@
             <a href="#/shop" class="btn btn-outline btn-block">Continue shopping</a>
           </div>
           <p class="summary-footnote">
-            Free delivery on all orders · 7-day returns on unused, unopened items in original packaging.
+            ${deliveryFootnote(t)}
           </p>
         </aside>
       </div>
@@ -1072,7 +1103,7 @@
       </ul>
       <div class="summary-rows" style="margin-bottom:0">
         <div class="summary-row"><span>Subtotal</span><strong>${R(t.sub)}</strong></div>
-        <div class="summary-row"><span>Delivery</span><span class="free-tag">Free</span></div>
+        <div class="summary-row"><span>Delivery</span>${deliveryValueHtml(t.ship)}</div>
         <div class="summary-row total"><span>Total (incl. VAT)</span><span>${R(t.total)}</span></div>
       </div>
     `;
@@ -1188,7 +1219,7 @@
             Place order · <span id="checkout-btn-total">${R(t.total)}</span>
           </button>
           <p class="checkout-footnote">
-            Free courier delivery nationwide · Prices in ZAR incl. VAT
+            R99 delivery under R750, free from R750 · Prices in ZAR incl. VAT
           </p>
         </form>
 
@@ -1305,7 +1336,7 @@
         ...lines,
         '',
         `Subtotal: ${R(latest.sub)}`,
-        'Delivery: FREE',
+        `Delivery: ${deliveryLineText(latest.ship)}`,
         `TOTAL: ${R(latest.total)} (ZAR incl. VAT)`,
         '',
         `Name: ${name}`,
@@ -1322,6 +1353,7 @@
         msg,
         total: latest.total,
         sub: latest.sub,
+        ship: latest.ship,
         payment: payment.id,
         paymentLabel: payment.label,
         items: latest.items.map((i) => ({
@@ -1483,13 +1515,13 @@
         <div class="done-banner">
           <p class="eyebrow">Order Recorded</p>
           <h1>Thank you — Order ${esc(o.no)} is ready</h1>
-          <p>Payment method: <strong>${esc(payMethod.label)}</strong> · Total: <strong>${R(o.total)}</strong> (Free courier delivery)</p>
+          <p>Payment method: <strong>${esc(payMethod.label)}</strong> · Total: <strong>${R(o.total)}</strong> (${o.ship === 0 ? 'Free courier delivery' : `${R(o.ship)} courier delivery`})</p>
         </div>
 
         <section class="step-card" aria-labelledby="done-step1-heading">
           <span class="step-kicker">Step 01 · Dispatch Confirmation</span>
           <h2 id="done-step1-heading">Send us your order summary</h2>
-          <p class="muted step-intro">Send via WhatsApp or Email below so our George dispatch desk can confirm stock and book your free courier delivery:</p>
+          <p class="muted step-intro">Send via WhatsApp or Email below so our George dispatch desk can confirm stock and book your courier delivery:</p>
           <div class="done-actions">
             <a class="btn btn-primary" id="wa" href="${waHref}" target="_blank" rel="noopener">Send on WhatsApp</a>
             <a class="btn btn-outline" id="mail" href="${mailHref}">Send via Email</a>

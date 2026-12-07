@@ -1,13 +1,13 @@
 const PAGES={
 "about-us": `<h2>About EJ Surgical Solutions – Care Cupboard</h2>
-<p>Care Cupboard is the online home-care shop of <strong>EJ Surgical Solutions (Pty) Ltd</strong>, making it easy to look after the people you love at home. We stock everyday health and home-care essentials for families and carers: blood pressure monitors and pulse oximeters, first aid and wound-care supplies, incontinence and carer products, and bathroom and mobility aids — with free delivery across South Africa.</p>
+<p>Care Cupboard is the online home-care shop of <strong>EJ Surgical Solutions (Pty) Ltd</strong>, making it easy to look after the people you love at home. We stock everyday health and home-care essentials for families and carers: blood pressure monitors and pulse oximeters, first aid and wound-care supplies, incontinence and carer products, and bathroom and mobility aids. Delivery is R99 on orders under R750, and free from R750, across South Africa.</p>
 <h3>Who we are</h3>
 <p>Products in Care Cupboard are supplied by <strong>EJ Surgical Solutions</strong>, a SAHPRA-licensed medical supplier based in George, Western Cape, serving doctors and clinics across the Garden Route. What you order for your home is supplied with the same care and clinical standards trusted by local healthcare practices.</p>
 <h3>What we promise</h3>
 <ul>
 <li><strong>Supplied by EJ Surgical Solutions</strong> — a SAHPRA-licensed medical supplier serving doctors and clinics across the Garden Route.</li>
 <li><strong>Fair, clear prices</strong> in South African rand (ZAR), VAT included.</li>
-<li><strong>Free delivery on all orders</strong> anywhere in South Africa.</li>
+<li><strong>R99 delivery on orders under R750, free from R750</strong>, anywhere in South Africa.</li>
 <li><strong>7-day returns</strong> on unused, unopened items in original packaging.</li>
 <li><strong>Discreet packaging</strong> for personal-care items.</li>
 <li><strong>Real people</strong> in George who answer email and WhatsApp.</li>
@@ -33,7 +33,8 @@ const PAGES={
 <p>We deliver by courier to street addresses across South Africa. We don't currently ship outside South Africa.</p>
 <h3>Delivery costs</h3>
 <ul>
-<li><strong>Free delivery on all orders</strong> anywhere in South Africa (R0 delivery fee, no minimum spend).</li>
+<li><strong>R99 delivery</strong> on orders under R750, anywhere in South Africa.</li>
+<li><strong>Free delivery</strong> on orders of R750 or more.</li>
 </ul>
 <h3>Delivery times</h3>
 <p>Orders confirmed and paid before 12:00 on a working day are usually dispatched the same or the next working day. Delivery takes <strong>2–5 working days</strong> after dispatch to main centres. Outlying and rural areas can take a little longer. Weekends and public holidays aren't working days.</p>
@@ -61,7 +62,7 @@ const PAGES={
 <li>Pack the item securely, with all its parts, manuals and original packaging.</li>
 </ol>
 <h3>5. Refunds</h3>
-<p>We refund to your original payment method once we've received and checked the item, within 30 days at most and usually much sooner. Delivery is free on all orders, and for faulty or wrong items we also cover reasonable return courier costs.</p>
+<p>We refund to your original payment method once we've received and checked the item, within 30 days at most and usually much sooner. Delivery is R99 on orders under R750 and free from R750. For faulty or wrong items we also cover reasonable return courier costs. Delivery fees already paid are refunded when the whole order is returned unused and unopened, or when we accept a return because an item is faulty or wrong.</p>
 <h3>6. Bundles</h3>
 <p>Bundles and kits are sold as one item. A change-of-mind return must include the complete, unopened bundle. If one item in a bundle is faulty, we'll replace that item.</p>
 <p><strong>EJ Surgical Solutions (Pty) Ltd</strong> (Care Cupboard)<br>Registration no. 2018/428518/07 · VAT no. 4750292379<br>George, Western Cape, 6529<br>Email: <a href="mailto:orders@ejsurgicalsolutions.co.za">orders@ejsurgicalsolutions.co.za</a> · WhatsApp / Phone: <a href="https://wa.me/27817361219" target="_blank" rel="noopener">081 736 1219</a></p>
@@ -107,7 +108,7 @@ const PAGES={
 <h3>2. Orders and contract</h3>
 <p>Placing an order is an offer to buy. A contract is formed when we confirm your order and accept payment. We may decline or cancel an order (with a full refund) if an item is out of stock, a price or description was clearly wrong, or we suspect fraud.</p>
 <h3>3. Prices and payment</h3>
-<p>All prices are in South African rand (ZAR) and include VAT at the current rate. Delivery is free on all orders across South Africa. Payment is by EFT to the Capitec Business account shown at checkout (using your order number as reference), or via a secure Yoco or PayFast payment link sent when we confirm your order. We dispatch once payment clears.</p>
+<p>All prices are in South African rand (ZAR) and include VAT at the current rate. Delivery is R99 on orders under R750, and free from R750, across South Africa. Payment is by EFT to the Capitec Business account shown at checkout (using your order number as reference), or via a secure Yoco or PayFast payment link sent when we confirm your order. We dispatch once payment clears.</p>
 <h3>4. Product information</h3>
 <p>We take care that descriptions and images are accurate, but packaging, colours and minor specifications may vary between batches. Images may be for illustration only.</p>
 <h3>5. Delivery</h3>
